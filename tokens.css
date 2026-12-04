@@ -1,0 +1,52 @@
+/* ============================================================
+   BRAND DAVID NEUVERTH - kanonicke tokeny
+   Zdroj: final-download-package/01-brand-foundation/design.md
+   Tenhle soubor je vychozi pro kazdou novou stranku, PDF i prezentaci.
+   Kdyz se brand zmeni, meni se tady a nikde jinde.
+   ============================================================ */
+
+:root{
+  /* Primarni paleta */
+  --dn-deep-slate:#24323A;   /* 25 % - tmave plochy, hero, nadpisy */
+  --dn-steel-teal:#43606A;   /* 15 % - sekundarni plochy, navigace */
+  --dn-warm-ivory:#ECE5D8;   /* 50 % - hlavni svetle pozadi */
+
+  /* Sekundarni paleta */
+  --dn-stone-beige:#B7B0A6;  /*  7 % - delici plochy, formulare */
+  --dn-copper-clay:#9C6B4F;  /*  3 % - akcent a CTA, nikdy velka plocha */
+  --dn-carbon-ink:#171A1D;   /*      - drobny text, vysoky kontrast */
+
+  /* Odvozene */
+  --dn-paper:#F6F2E9;
+  --dn-text:#3D4A51;
+  --dn-muted:#6B7378;
+  --dn-line:rgba(36,50,58,.16);
+
+  /* UI tokeny */
+  --dn-radius-card:18px;
+  --dn-radius-btn:10px;
+  --dn-shadow-soft:0 18px 48px rgba(23,26,29,.12);
+  --dn-border-soft:1px solid rgba(36,50,58,.14);
+
+  /* Typografie
+     Questa Display a Sofia Pro jsou placene. Dokud nejsou koupene,
+     jedou fallbacky, ktere uvadi sam brand kit. */
+  --dn-font-display:"Questa Display","Baskervville","Cormorant Garamond",Georgia,serif;
+  --dn-font-body:"Sofia Pro","Manrope","Avenir Next",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+/* Fallback fonty z Google Fonts, dokud nejsou koupene originaly:
+   <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+*/
+
+/* ------------------------------------------------------------
+   PRAVIDLA, KTERA SE NEPORUSUJI
+
+   1 · Copper Clay je podpisovy akcent, ne plocha. Linky, CTA, drobne detaily.
+   2 · Pomer barev drz zhruba 50/25/15/7/3. Ivory dominuje.
+   3 · Fotky: skutecny David. Vygenerovane portrety z brand kitu nejdou ven.
+   4 · Titul je "financni pruvodce". Ne poradce, ne konzultant.
+      V mockupech brand kitu je to spatne.
+   5 · Zadny stock handshake, zadne traderske grafy, zadna spiritualni symbolika.
+   6 · Hodne negativniho prostoru. Radsi min bloku nez vic.
+   ------------------------------------------------------------ */

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chvilku strpení</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="2;url=/sebehodnota/?zdroj=qr">
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#24323A;color:#ECE5D8;
+       font:17px/1.6 Manrope,"Avenir Next",-apple-system,BlinkMacSystemFont,sans-serif;text-align:center;padding:24px}
+  a{color:#ECE5D8}
+</style>
+</head>
+<body>
+<p>Přesměrovávám vás na stránku s videonávodem.<br><a href="/sebehodnota/?zdroj=qr">Když se nic nestane, klikněte sem.</a></p>
+<script>
+/* Měření (mereni.js) se tu stihne načíst a odeslat návštěvu, pak jde člověk na stránku se zápisem. */
+setTimeout(function () { location.replace('/sebehodnota/?zdroj=qr'); }, 900);
+</script>
+<script src="/mereni.js" defer></script>
+</body>
+</html>

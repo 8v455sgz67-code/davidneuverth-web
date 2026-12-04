@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Jasno v penězích. Klid v hlavě. | David Neuverth</title>
+<meta name="description" content="Tři setkání a tři měsíce zavádění. Srovnáme osobní, rodinné a podnikatelské peníze a zjistíme, kolik vám podnikání doopravdy vydělává.">
+<meta property="og:title" content="Jasno v penězích. Klid v hlavě.">
+<meta property="og:description" content="Tři setkání a tři měsíce zavádění. Pro OSVČ a podnikatele ve službách.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://davidneuverth.cz/jasno/">
+<meta property="og:image" content="https://davidneuverth.cz/jasno/media/david-portret.jpg">
+<link rel="canonical" href="https://davidneuverth.cz/jasno/">
+<link rel="icon" href="media/david-portret.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --deep-slate:#24323A; --steel-teal:#43606A; --warm-ivory:#ECE5D8;
+    --stone-beige:#B7B0A6; --copper:#9C6B4F; --carbon-ink:#171A1D;
+    --white:#FFFFFF; --border:rgba(36,50,58,0.14);
+    --shadow-soft:0 18px 48px rgba(23,26,29,0.12);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--white);color:var(--carbon-ink);
+    font-family:'Manrope',sans-serif;line-height:1.65;font-size:17px;
+    -webkit-font-smoothing:antialiased}
+  img,video{max-width:100%;display:block}
+
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;
+    color:var(--deep-slate);margin:0 0 20px;line-height:1.2;text-wrap:balance}
+  h1{font-size:clamp(34px,5.2vw,48px)}
+  h2{font-size:clamp(27px,3.6vw,36px)}
+  h3{font-size:20px;margin-bottom:8px}
+  p{margin:0 0 18px}
+  section.dark h1,section.dark h2,section.dark h3,
+  .hero h1,.hero h2,.hero h3{color:var(--warm-ivory)}
+
+  .wrap{max-width:780px;margin:0 auto;padding:0 24px}
+  .wrap-wide{max-width:960px;margin:0 auto;padding:0 24px}
+  section{padding:76px 0}
+  section.dark{background:var(--deep-slate);color:var(--warm-ivory)}
+  section.cream{background:var(--warm-ivory)}
+
+  .btn{display:inline-block;background:var(--copper);color:var(--white);
+    font-weight:600;font-family:'Manrope',sans-serif;padding:16px 32px;
+    border-radius:10px;font-size:16.5px;text-decoration:none;
+    box-shadow:var(--shadow-soft);border:0;cursor:pointer}
+  .btn:hover{background:#8A5C43}
+  .micro{display:block;font-size:13.5px;opacity:0.7;margin-top:12px}
+  .center{text-align:center}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+
+  /* Uvod */
+  .hero{background:var(--deep-slate);color:var(--warm-ivory);text-align:center;
+    padding-top:64px;padding-bottom:64px}
+  .hero .podnadpis{font-family:'Cormorant Garamond',serif;font-weight:600;
+    font-size:clamp(21px,2.6vw,27px);line-height:1.35;margin:0 auto 10px;max-width:640px}
+  .hero .komu{font-size:15px;opacity:0.72;max-width:560px;margin:0 auto 28px}
+  /* Uzsi vyrez na video: Petra rekla, ze je v zabéru utopeny v bilem prostoru */
+  .video-ram{max-width:500px;margin:34px auto 0;border-radius:16px;overflow:hidden;
+    box-shadow:var(--shadow-soft);background:#000}
+  /* Zdroj ma jen 640x360. Orez delame zvetsenim obrazu a zaroven uzsim ramem,
+     aby se obraz neroztahoval nad svou rozlisovaci schopnost a nerozmazal se.
+     Teziste je na Davidovi, ne na stene. */
+  .video-ram video{width:100%;transform:scale(1.48);transform-origin:47% 30%}
+
+  /* Formát spoluprace */
+  .kroky{display:grid;gap:14px;margin:26px 0 30px}
+  .krok{background:var(--white);border:1px solid var(--border);border-radius:16px;
+    padding:22px 26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+  .krok .cis{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--copper);
+    line-height:1}
+  .krok p{margin:0;font-size:16px}
+  .fakt{background:var(--white);border-left:3px solid var(--copper);
+    padding:16px 22px;border-radius:0 12px 12px 0;margin:12px 0;font-size:16px}
+
+  /* Ctyri vrstvy, graficky */
+  .vrstvy{display:grid;gap:12px;margin:30px 0}
+  .vrstva{display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:start;
+    background:var(--white);border-radius:16px;padding:24px 26px;
+    border:1px solid var(--border)}
+  .vrstva .cis{font-family:'Cormorant Garamond',serif;font-size:34px;
+    color:var(--copper);line-height:0.9}
+  .vrstva h3{margin:0 0 6px}
+  .vrstva p{margin:0;font-size:15.5px;opacity:0.88}
+  .sipka{text-align:center;font-size:20px;color:var(--copper);line-height:1;margin:-4px 0}
+
+  /* Vysledky */
+  .vysledky{display:grid;gap:0;margin:26px 0 0}
+  .vysledky li{list-style:none;padding:18px 0 18px 34px;position:relative;
+    border-bottom:1px solid var(--border);font-size:16.5px}
+  .vysledky li:last-child{border-bottom:0}
+  .vysledky li::before{content:"";position:absolute;left:0;top:29px;
+    width:18px;height:1px;background:var(--copper)}
+  .vysledky strong{display:block;font-size:17.5px}
+
+  /* Poznavate se */
+  .vlajka{font-family:'Cormorant Garamond',serif;font-size:clamp(23px,3vw,30px);
+    line-height:1.3;color:var(--deep-slate);border-left:3px solid var(--copper);
+    padding:6px 0 6px 26px;margin:0 0 34px}
+  .situace{margin:22px 0 0;padding:0}
+  .situace li{list-style:none;padding:13px 0 13px 28px;position:relative;
+    border-bottom:1px solid var(--border);font-size:16.5px}
+  .situace li:last-child{border-bottom:0}
+  .situace li::before{content:"";position:absolute;left:0;top:24px;
+    width:14px;height:1px;background:var(--copper)}
+
+  /* O mne */
+  .omne{display:grid;grid-template-columns:0.9fr 1.1fr;gap:44px;align-items:start}
+  .omne img{border-radius:18px;box-shadow:var(--shadow-soft);width:100%}
+
+  /* Reference */
+  .ref{background:var(--white);border:1px solid var(--border);border-radius:18px;
+    padding:30px 32px;margin-bottom:20px}
+  .ref .jmeno{font-weight:700;font-size:17px;color:var(--deep-slate)}
+  .ref .role{font-size:13px;opacity:0.65;margin-bottom:16px}
+  .ref blockquote{margin:0 0 12px;font-size:16px;font-style:normal}
+  .ref .vysledek{font-size:14.5px;opacity:0.75;border-top:1px solid var(--border);
+    padding-top:14px;margin-top:16px}
+  .ref video{border-radius:12px;margin:16px 0}
+
+  /* Pro koho */
+  .dvojice{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:26px}
+  .dvojice ul{margin:0;padding:0}
+  .dvojice li{list-style:none;padding:10px 0 10px 28px;position:relative;font-size:16px}
+  .ano li::before{content:"✓";position:absolute;left:0;color:var(--copper);font-weight:700}
+  .ne li::before{content:"—";position:absolute;left:0;color:var(--stone-beige)}
+
+  /* Garance */
+  .garance{background:var(--white);border-radius:18px;padding:34px 36px;
+    box-shadow:var(--shadow-soft)}
+
+  footer{padding:36px 0;text-align:center;font-size:13px;
+    background:var(--deep-slate);color:var(--stone-beige)}
+  footer a{color:var(--stone-beige)}
+
+  @media (max-width:760px){
+    section{padding:56px 0}
+    .omne,.dvojice{grid-template-columns:1fr;gap:26px}
+    .krok{grid-template-columns:1fr;gap:8px}
+    .vrstva{grid-template-columns:44px 1fr;gap:14px;padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- 1 · ÚVOD -->
+<section class="hero">
+  <div class="wrap">
+    <h1>Jasno v penězích.<br>Klid v hlavě.</h1>
+    <p class="podnadpis">Pomohu vám srovnat osobní, rodinné a podnikatelské peníze a zjistit, kolik vám podnikání doopravdy vydělává.</p>
+    <p class="komu">Pro OSVČ a podnikatele ve službách, kteří pracují naplno a stejně jim nezůstává tolik, kolik by mělo.</p>
+    <a class="btn" href="#hovor">Chci mít jasno</a>
+    <span class="micro">30 minut, zdarma, nic nepodepisujete</span>
+    <div class="video-ram">
+      <video controls preload="metadata" playsinline poster="media/vsl-poster.jpg">
+        <source src="media/vsl-video-115x.mp4" type="video/mp4">
+        Váš prohlížeč video nepřehraje.
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · CO TO JE -->
+<section>
+  <div class="wrap">
+    <h2>Tři setkání a tři měsíce zavádění</h2>
+    <p>Není to kurz, členství ani nahrávky, které si pustíte sami. Je to řízená práce ve dvou.</p>
+
+    <div class="kroky">
+      <div class="krok"><div class="cis">1</div><div>
+        <h3>Váš vztah k penězům</h3>
+        <p>Podle čeho se rozhodujete, aniž o tom víte.</p></div></div>
+      <div class="krok"><div class="cis">2</div><div>
+        <h3>Vaše skutečná čísla</h3>
+        <p>Co vás živí, co dotujete, kam peníze odtékají.</p></div></div>
+      <div class="krok"><div class="cis">3</div><div>
+        <h3>Vaše ceny</h3>
+        <p>Kolik má vaše práce stát a jak to říct bez omlouvání.</p></div></div>
+    </div>
+
+    <p><strong>Tři pracovní setkání po třech hodinách.</strong> Online nebo osobně.</p>
+    <p><strong>Pak tři měsíce, kdy to zavádíte do praxe a nejste v tom sami.</strong> Phil, moje expertní AI, je vám k dispozici nonstop. K tomu dva osobní hovory se mnou, ve druhém a třetím měsíci, na to, co se při zavádění zadrhne.</p>
+
+    <p class="fakt"><strong>V jednom běhu pracuji s devíti lidmi.</strong> Víc jich nezvládnu tak, jak chci.</p>
+    <p class="fakt"><strong>Cenu probereme na úvodním hovoru.</strong> Levné to není a nemá být.</p>
+  </div>
+</section>
+
+<!-- 3 · ČTYŘI VRSTVY -->
+<section class="cream">
+  <div class="wrap">
+    <h2>Vztah · Čísla · Ceny · Systém. V tomhle pořadí.</h2>
+    <p>Na tom pořadí záleží víc než na čemkoli jiném. Když to otočíte, vrátí se to zpátky.</p>
+
+    <div class="vrstvy">
+      <div class="vrstva"><div class="cis">1</div><div>
+        <h3>Vztah</h3>
+        <p>Že peníze se musí tvrdě odpracovat. Že chtít víc je sobecké. To nejsou názory, to jsou vzorce, podle kterých se rozhodujete, aniž si to uvědomujete.</p></div></div>
+      <div class="sipka" aria-hidden="true">↓</div>
+      <div class="vrstva"><div class="cis">2</div><div>
+        <h3>Čísla</h3>
+        <p>Víte, co přišlo na účet. Nevíte, co z toho zůstalo. Tohle se nedá odhadnout, musí se to uvidět přesně.</p></div></div>
+      <div class="sipka" aria-hidden="true">↓</div>
+      <div class="vrstva"><div class="cis">3</div><div>
+        <h3>Ceny</h3>
+        <p>Tady se to láme. Správnou cenu nestačí spočítat. Musíte jí rozumět, věřit jí a umět ji říct bez omlouvání.</p></div></div>
+      <div class="sipka" aria-hidden="true">↓</div>
+      <div class="vrstva"><div class="cis">4</div><div>
+        <h3>Systém</h3>
+        <p>Jednorázové uvědomění nestačí. Musí existovat způsob, podle kterého pak s penězi zacházíte opakovaně. Systém, o který se opřete a podle kterého se dál rozhodujete jednodušeji.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · CO Z TOHO BUDETE MÍT -->
+<section>
+  <div class="wrap">
+    <h2>Po třech měsících vám to přestane ležet v hlavě</h2>
+    <p>Přestanete hádat a začnete vědět.</p>
+
+    <ul class="vysledky">
+      <li><strong>Kolik vám podnikání doopravdy vydělává.</strong> Ne co přišlo na účet, ale co zůstalo.</li>
+      <li><strong>Která služba vás živí a která vás dotuje.</strong> Černé na bílém, u každé zvlášť.</li>
+      <li><strong>Jakou cenu má vaše práce mít.</strong> Spočítanou, ne odhadnutou.</li>
+      <li><strong>Umět si říct o vyšší cenu.</strong> A nemuset ji obhajovat.</li>
+      <li><strong>Kolik si můžete bezpečně poslat sobě.</strong> A kdy.</li>
+      <li><strong>Jak oddělit osobní, rodinné a podnikatelské peníze,</strong> aby se přestaly slévat do jednoho chaosu.</li>
+      <li><strong>Podle čeho se rozhodovat dál.</strong> Systém uzpůsobený vám, ne obecná šablona.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5 · POZNÁVÁTE SE -->
+<section class="cream">
+  <div class="wrap">
+    <p class="vlajka">Navenek může všechno působit v pořádku. Uvnitř ale možná stále necítíte, že se o své podnikání můžete opravdu opřít.</p>
+
+    <h2>Nemusí vám chybět peníze. Stačí, že v nich nemáte jasno.</h2>
+
+    <ul class="situace">
+      <li>Víte, co přišlo na účet. Nevíte, co z toho zůstalo.</li>
+      <li>Nevíte, která z vašich služeb vás živí a která vás dotuje.</li>
+      <li>Ceny máte podle pocitu, ne podle toho, co vaše práce stojí.</li>
+      <li>Osobní, firemní a rodinné peníze se vám slévají dohromady.</li>
+      <li>Můžete mít plný kalendář a slabou ekonomiku.</li>
+    </ul>
+
+    <p style="margin-top:26px">Ani u jedné z těch věcí není problém v počítání.</p>
+  </div>
+</section>
+
+<!-- 6 · KDO VÁS TÍM POVEDE -->
+<section>
+  <div class="wrap-wide">
+    <div class="omne">
+      <img src="media/david-portret.jpg" alt="David Neuverth" width="560" height="700">
+      <div>
+        <h2>Nedávám odpovědi. Kladu otázky, u kterých si odpověď najdete vy.</h2>
+        <p>A pak to podložím čísly, aby vám to nevyprchalo.</p>
+        <p>Kdo dělá jenom otázky, nechá vás s uvědoměním, které za tři týdny vyšumí. Kdo dělá jenom čísla, nechá vás s tabulkou, do které se stejně bojíte napsat vyšší cenu.</p>
+        <p><strong>Nejde o peníze jako takové. Jde o váš vztah k nim.</strong> Většina lidí, se kterými sedím, umí počítat. Co jim chybí, je dovolit si vidět, co jim ta čísla o nich říkají.</p>
+        <p>Cílem není si ty peníze podržet. Cílem je vědět, že přijdou znovu, a přestat je držet pevně ze strachu, že už nepřitečou.</p>
+        <p>Prošel jsem armádou, kde jsem spravoval majetek v řádu stovek milionů. Ve světě peněz a investic se pohybuji 15 let. Spravuji firmu pro řemeslnou výrobu.</p>
+        <p>Sám jsem si prošel dluhy, rozchodem a restartem od nuly. Uměl jsem spravovat cizí majetek a přitom jsem ve vlastním životě neměl srovnané, co pro mě peníze znamenají. Tehdy mi došlo, že to není problém znalostí. Je to problém vztahu.</p>
+        <p><strong>Nejsem guru, kouč ani terapeut.</strong> Nedávám rady a nesoudím.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · REFERENCE -->
+<section class="cream">
+  <div class="wrap">
+    <h2>Co říkají lidé, se kterými jsem pracoval</h2>
+
+    <div class="ref">
+      <div class="jmeno">Lenka Boušková</div>
+      <div class="role">majitelka pilates studia</div>
+      <video controls preload="none" poster="media/lenka-poster.jpg">
+        <source src="media/lenka-cele.mp4" type="video/mp4">
+      </video>
+      <blockquote>„Pracovala jsem jenom za náklady a za živobytí. Cítila jsem se jako živnostnice, ne jako podnikatelka.“</blockquote>
+      <blockquote>„Změnila jsem, jak vnímám svoji cenu a hodnotu své práce. Přišly větší příjmy. Systém mi uvolnil ruce, je jasně daný a není co řešit.“</blockquote>
+      <p class="vysledek">Zjistila, že 40 % lekcí učila pod nákladovou cenou. Nastavila systém pronájmu studia s bonusovým modelem. Poprvé má přehled o rodinných i podnikatelských financích.</p>
+    </div>
+
+    <div class="ref">
+      <div class="jmeno">Petra Drahanská</div>
+      <div class="role">lektorka a průvodkyně osobního rozvoje</div>
+      <blockquote>„Díky promyšlené struktuře dotazování jsem se dostala k příběhům, které stály za mým vztahem k penězům. Otevřelo se mi téma pohrdání hodnotou, kterou přirozeně nesu, a také podprahového odporu k hromadění, který blokoval všechny moje investiční pokusy, aniž bych si to uvědomovala.“</blockquote>
+      <blockquote>„Peníze jsou zrcadlo. Nejde o konkrétní částku na účtu. Jde o vnitřní pocit důvěry a reálné zazdrojování.“</blockquote>
+      <blockquote>„K tomu David vede a nabízí kromě funkčních excelových tabulek a konkrétních finančních strategií také dar rozkrýt, co za naším vztahem k penězům skutečně stojí. Za mě skvělé kombo.“</blockquote>
+    </div>
+
+    <div class="ref">
+      <div class="jmeno">Andrea Podlipská</div>
+      <div class="role">podnikatelka</div>
+      <blockquote>„Pro mne je to setkání výjimečným prostorem bezpečí.“</blockquote>
+      <blockquote>„Pocit, že opravdu posloucháš, nejen to co říkám, ale i to co je mezi řádky.“</blockquote>
+      <blockquote>„Říkáš toho hodně, i když jsi zticha.“</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · PRO KOHO -->
+<section class="dark">
+  <div class="wrap">
+    <h2>Pro koho to je a pro koho ne</h2>
+    <div class="dvojice">
+      <div>
+        <h3>Je to pro vás, pokud</h3>
+        <ul class="ano">
+          <li>Máte fungující podnikání a klienty, ne nápad na papíře</li>
+          <li>Váš roční obrat je milion korun a víc</li>
+          <li>Chcete slyšet pravdu, ne potvrzení</li>
+          <li>Jste ochotni ukázat skutečná čísla, i ta nepříjemná</li>
+          <li>Počítáte s tím, že část práce odvedete vy</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Není to pro vás, pokud</h3>
+        <ul class="ne">
+          <li>Jste na úplném začátku a nemáte z čeho vycházet</li>
+          <li>Hledáte rychlý trik</li>
+          <li>Chcete, aby vám někdo nastavil systém za vás, bez vaší účasti</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · GARANCE -->
+<section class="cream">
+  <div class="wrap">
+    <div class="garance">
+      <h2>Garance jasna</h2>
+      <p>Po prvním setkání se rozhodujete vy. Když řeknete, že to není pro vás, vracím celou částku.</p>
+      <p>A když do toho půjdete: odvedete svou část a po třech měsících pořád nebudete vědět, kolik vám podnikání vydělává, kam peníze odtékají a jaké mají být vaše ceny? <strong>Pokračujeme, dokud to vědět nebudete. Bez doplatku.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · ZÁVĚR -->
+<section id="hovor" class="center">
+  <div class="wrap">
+    <h2>Většinou stačí jeden rozhovor, aby se ukázal další krok.</h2>
+    <p>Třicet minut, ve kterých nebudete nic vysvětlovat ani obhajovat. Zeptám se na vaši situaci a budete mluvit vy. Na konci vám řeknu na rovinu, jestli vám dokážu pomoct. Pokud ne, doporučím jiný krok.</p>
+    <a class="btn" href="https://calendly.com/neuverth/uvodni-hovor">Chci mít jasno</a>
+    <span class="micro">Zdarma · 30 minut · online · nic nepodepisujete</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    David Neuverth · Březnice 90, 391 71 · IČO 88375943<br>
+    <a href="https://davidneuverth.cz/ochrana-osobnich-udaju/">Ochrana osobních údajů</a> ·
+    <a href="https://davidneuverth.cz/obchodni-podminky/">Obchodní podmínky</a>
+  </div>
+</footer>
+
+</body>
+</html>
