@@ -89,6 +89,7 @@ section[id]{scroll-margin-top:24px}
 .uvod .obal{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--m6);
   align-items:center;padding-top:var(--m7);padding-bottom:var(--m7)}
 .uvod h1{color:var(--dn-warm-ivory)}
+.uvod .podnadpis{font-family:var(--dn-font-display);font-style:italic;font-size:clamp(20px,2.3vw,26px);line-height:1.35;color:var(--dn-warm-ivory);margin:var(--m3) 0 0;max-width:var(--sirka-text)}
 .uvod .perex{color:var(--dn-stone-beige);margin:var(--m3) 0 var(--m4)}
 /* Slogan v uvodu. Medena na tmave bridlici nema dost kontrastu, proto je medena jen
    linka vlevo a text zustava ivory. */
